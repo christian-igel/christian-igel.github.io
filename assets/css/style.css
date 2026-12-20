@@ -137,6 +137,16 @@ vol {
         text-decoration:none;
 }
 
+.authors-toggle { font-size:x-small;
+	border-style:outset;
+	border-width:thin;
+	border-color:#005500;
+	color:#005500;
+	text-decoration:none;
+	text-align:right;
+    text-decoration:none;
+	cursor: pointer; }
+
 .topsep {
 	margin-top:3em;
 }
@@ -293,3 +303,7 @@ a:hover {
 html { 
 	scrollbar-gutter: stable; 
 }
+
+.authors-cb, .authors-full { display: none; }
+.authors-cb:checked ~ .authors-full  { display: inline; }
+.authors-cb:checked ~ .authors-short { display: none; }
